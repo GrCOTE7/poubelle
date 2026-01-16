@@ -16,7 +16,7 @@ import requests, os
 # print(API_URL)
 # exit()
 
-st.title("Poubelle Intelligente")
+st.title("Poubelle Intelligente 777")
 
 upload = st.file_uploader("Chargez l'image de votre objet", type=["png", "jpeg", "jpg"])
 

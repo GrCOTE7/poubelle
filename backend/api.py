@@ -30,7 +30,7 @@ def preprocess(img):
 
 @app.get("/")
 def great() -> dict:
-    return {"message": "Bonjour 7_7_7"}
+    return {"message": "Bonjour 7_7_7 123 456"}
 
 
 @app.post("/predict")
